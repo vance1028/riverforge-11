@@ -31,7 +31,7 @@ func Parse(name string) (*Parsed, error) {
 	return &Parsed{
 		Edition:    m[1],
 		Author:     m[2],
-		WorkNumber: m[3],
+		WorkNumber: normalizeWork(m[3]),
 		Ext:        strings.ToLower(m[4]),
 		Raw:        base,
 	}, nil
